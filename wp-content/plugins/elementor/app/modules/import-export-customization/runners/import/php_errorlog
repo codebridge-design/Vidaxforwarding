@@ -1,0 +1,8 @@
+[08-Jan-2026 10:33:38 UTC] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Import\Import_Runner_Base" not found in /home/customer/www/vidaxlforwarding.com/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/import/wp-content.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/vidaxlforwarding.com/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/import/wp-content.php on line 8
+[08-Jan-2026 10:36:29 UTC] PHP Fatal error:  Uncaught Error: Class "Elementor\App\Modules\ImportExportCustomization\Runners\Import\Import_Runner_Base" not found in /home/customer/www/vidaxlforwarding.com/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/import/wp-content.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/customer/www/vidaxlforwarding.com/public_html/wp-content/plugins/elementor/app/modules/import-export-customization/runners/import/wp-content.php on line 8
